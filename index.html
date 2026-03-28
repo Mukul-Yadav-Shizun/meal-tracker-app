@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Meal Tracker</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+  <h1>🍽️Shizun's Meal Tracker</h1>
+
+  <!-- SUMMARY -->
+  <div class="summary">
+
+    <div class="progress-box">
+      <p>Calories: <span id="calories">0</span> / 2800</p>
+      <div class="bar">
+        <div id="calorie-bar" class="fill"></div>
+      </div>
+    </div>
+
+    <div class="progress-box">
+      <p>Protein: <span id="protein">0</span> / 80g</p>
+      <div class="bar">
+        <div id="protein-bar" class="fill protein"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- MEALS -->
+  <div class="meals">
+
+    <!-- MORNING -->
+    <div class="meal">
+      <h3>🌅 Morning</h3>
+      <ul id="list-morning"></ul>
+      <button onclick="addMeal('morning', this)">Mark as Eaten</button>
+    </div>
+
+    <!-- BREAKFAST -->
+    <div class="meal">
+      <h3>🍳 Breakfast</h3>
+      <ul id="list-breakfast"></ul>
+      <button onclick="addMeal('breakfast', this)">Mark as Eaten</button>
+    </div>
+
+    <!-- MID-MORNING -->
+    <div class="meal">
+      <h3>🍎 Mid-Morning</h3>
+      <ul id="list-midmorning"></ul>
+      <button onclick="addMeal('midmorning', this)">Mark as Eaten</button>
+    </div>
+
+    <!-- LUNCH -->
+    <div class="meal">
+      <h3>🍛 Lunch</h3>
+      <ul id="list-lunch"></ul>
+      <button onclick="addMeal('lunch', this)">Mark as Eaten</button>
+    </div>
+
+    <!-- PRE-WORKOUT -->
+    <div class="meal">
+      <h3>⚡ Pre-Workout</h3>
+      <ul id="list-preworkout"></ul>
+      <button onclick="addMeal('preworkout', this)">Mark as Eaten</button>
+    </div>
+
+    <!-- POST-WORKOUT -->
+    <div class="meal">
+      <h3>🥤 Post-Workout</h3>
+      <ul id="list-postworkout"></ul>
+      <button onclick="addMeal('postworkout', this)">Mark as Eaten</button>
+    </div>
+
+    <!-- DINNER -->
+    <div class="meal">
+      <h3>🍽️ Dinner</h3>
+      <ul id="list-dinner"></ul>
+      <button onclick="addMeal('dinner', this)">Mark as Eaten</button>
+    </div>
+
+    <!-- BEFORE SLEEP -->
+    <div class="meal">
+      <h3>🌙 Before Sleep</h3>
+      <ul id="list-sleep"></ul>
+      <button onclick="addMeal('sleep', this)">Mark as Eaten</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

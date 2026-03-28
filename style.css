@@ -1,0 +1,114 @@
+/* RESET */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+/* TITLE */
+h1 {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 28px;
+}
+
+/* SUMMARY CARD */
+.summary {
+  width: 90%;
+  max-width: 500px;
+  margin: auto;
+  padding: 20px;
+  background: #1e293b;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.4);
+}
+
+/* PROGRESS */
+.progress-box {
+  margin-bottom: 15px;
+}
+
+.bar {
+  width: 100%;
+  height: 18px;
+  background: #334155;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #22c55e, #4ade80);
+  transition: 0.4s;
+}
+
+.fill.protein {
+  background: linear-gradient(90deg, #3b82f6, #60a5fa);
+}
+
+/* GRID LAYOUT */
+.meals {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  padding: 20px;
+}
+
+/* MEAL CARD */
+.meal {
+  background: #1e293b;
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  transition: 0.3s;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+.meal:hover {
+  transform: scale(1.03);
+}
+
+/* COMPLETED STATE */
+.completed {
+  background: linear-gradient(135deg, #14532d, #166534);
+  border: 1px solid #22c55e;
+}
+
+/* LIST */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+}
+
+li {
+  background: #334155;
+  margin: 5px 0;
+  padding: 6px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+/* BUTTON */
+button {
+  margin-top: 10px;
+  padding: 10px;
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #22c55e, #4ade80);
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+button:active {
+  transform: scale(0.95);
+}
